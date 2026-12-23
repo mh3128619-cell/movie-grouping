@@ -1,0 +1,8 @@
+model,valid,clusters,noise,silhouette,davies_bouldin,calinski,params
+K-Means,True,6,0.0,0.2743716566612086,1.4626599609271185,1236.0379697845,"{'n_clusters': 6, 'n_init': 10}"
+Agglomerative,True,8,0.0,0.2640438546343924,1.367446504103804,1060.869347540599,"{'linkage': 'ward', 'n_clusters': 8}"
+K-Medoids,True,10,0.0,0.2595421609671076,1.412125172478793,1046.54367976167,{'n_clusters': 10}
+DBSCAN,True,15,0.151,0.2375890882227846,1.1824523019638096,753.5177214078544,"{'eps': 0.35, 'min_samples': 20}"
+Bisecting K-Means (bonus),True,6,0.0,0.22266492942860092,1.8120644668098214,1111.6174015380068,"{'bisecting_strategy': 'biggest_inertia', 'n_clusters': 6}"
+GMM,True,8,0.0,0.22063207761064207,1.7267409241153686,972.0817542820806,"{'covariance_type': 'full', 'n_components': 8}"
+HDBSCAN (bonus),False,36,0.117,0.2438922346462495,1.3715187522653913,538.4829200316728,"{'min_cluster_size': 15, 'min_samples': 1}"
