@@ -1,9 +1,10 @@
 # Movie Grouping (Content-Based Clustering)
 Data: The Movies Dataset (Rounak Banik, Kaggle), 45,466 rows; 42,142 after cleaning.
 
+For train.py, put movies_metadata.csv (from Kaggle) in data/.
 ## Run (Python 3.12.3)
     pip install -r requirements.txt
-    jupyter notebook movie_clustering.ipynb   # Run All; writes model.joblib
+    jupyter notebook movie_clustering_colab.ipynb   # Run All; writes model.joblib
     python train.py                           # same code without Jupyter
     streamlit run app.py
 Only load a model.joblib you created or trust. Keep movie_ml.py next to it.
